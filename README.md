@@ -41,8 +41,9 @@ I built Neural-Decider as an AI-assisted reflection experiment. I use choice-bas
 
 ### Iron-Forge
 
-I started Iron-Forge as a workout tracker for recording exercises, weights, and reps. I’ve worked on its Node.js and Express API, PostgreSQL schema, and frontend entry flow. I’m still refining the integration and deployment, so I don’t list a live demo yet.
+I built and deployed Iron-Forge so people can privately log workouts, including exercises, sets, weights, and reps.
 
+- **Live demo:** https://iron-forge-phi.vercel.app/
 - **Source code:** https://github.com/techieNiladri/Iron-Forge
 
 ### Keeper App
