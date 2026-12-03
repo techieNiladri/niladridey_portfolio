@@ -28,9 +28,11 @@ I built the site as a responsive single page using HTML, CSS, and vanilla JavaSc
 
 ### Productivity Garden
 
-I’m developing Productivity Garden as a full-stack MVP that turns tasks into seeds. I can plant a seed with a task, let it grow through a five-stage, 20-minute cycle, then harvest it after completing the task. Completing tasks unlocks higher-tier plant rewards.
+I built Productivity Garden to turn focused tasks into a collectible garden. Each task starts as a seed, grows through five stages over 20 minutes, and can then be harvested into a plant catalogue. Completing tasks unlocks higher-tier seed rewards.
 
-I’m building it with JavaScript, Vite, Supabase Auth, PostgreSQL, row-level security, and PostgreSQL RPCs. I added database integrity constraints and a transactional `plant_seed()` RPC, then integrated and tested it through the authenticated frontend. I’m hardening edge cases before deployment. The project is private and does not yet have a public demo.
+I built the frontend with vanilla JavaScript and esbuild, and used Supabase Auth and PostgreSQL for account and garden data. Database constraints and transactional functions keep planting and harvesting consistent, while row-level security keeps each garden private.
+
+- **Live demo:** https://productivity-garden-hazel.vercel.app/
 
 ### Neural-Decider
 
