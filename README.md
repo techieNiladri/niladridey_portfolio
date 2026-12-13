@@ -32,7 +32,8 @@ I built Productivity Garden to turn focused tasks into a collectible garden. Eac
 
 I built the frontend with vanilla JavaScript and esbuild, and used Supabase Auth and PostgreSQL for account and garden data. Database constraints and transactional functions keep planting and harvesting consistent, while row-level security keeps each garden private.
 
-- **Live demo:** https://productivity-garden-hazel.vercel.app/
+- **Try without signing in:** https://productivity-garden-hazel.vercel.app/sample/
+- **Live app (sign-in required):** https://productivity-garden-hazel.vercel.app/
 
 ### Neural-Decider
 
