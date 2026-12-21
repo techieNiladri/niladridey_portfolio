@@ -421,7 +421,7 @@ ul { list-style: none; }
    ============================================================ */
 .cursor { position: fixed; top: 0; left: 0; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--accent); pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); opacity: 0; transition: opacity var(--dur-fast), width var(--dur-base) var(--ease-spring), height var(--dur-base) var(--ease-spring), border-color var(--dur-base), background var(--dur-base); mix-blend-mode: difference; will-change: transform, width, height; }
 .cursor.active { opacity: 1; }
-.cursor.hover { width: 56px; height: 56px; border-color: transparent; background: var(--accent); }
+.cursor.hover { width: 56px; height: 56px; border-color: transparent; background: transparent; }
 @media (pointer: coarse) { .cursor { display: none; } }
 
 /* Bright editorial palette: paper, ink, violet, and a warm coral accent. */
@@ -453,7 +453,7 @@ body { background:var(--bg); color:var(--fg); }
 }
 .grid-overlay { opacity:.035; }
 .cursor { border-color:var(--accent); }
-.cursor.hover { background:var(--accent); }
+.cursor.hover { background:transparent; }
 .container { max-width:1180px; }
 .section { padding:clamp(4rem,7vw,6.5rem) 0; }
 .section-header { margin-bottom:2.75rem; }
